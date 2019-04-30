@@ -1,3 +1,3 @@
 The first thing we're going to look at is the server side delivery from Adobe Target. Now, we've covered this in previous labs but more from a conceptual level with only basic practical use cases. Let's take a look at how we can integrate this API into a Node.js application. 
 
-If you take a look at app.js you'll find everything you need to answer the questions in [round one](https://anhawkin.businesscatalyst.com/summit/techlab24-quiz.html).   
+If you take a look at app.js and [this](https://www.npmjs.com/package/@adobe/target-node-client) resource you'll find everything you need to answer the questions in [round one](https://anhawkin.businesscatalyst.com/summit/techlab24-quiz.html).   
