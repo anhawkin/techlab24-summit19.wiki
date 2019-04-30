@@ -6,6 +6,10 @@ We've designed a lab that places some Adobe Experience Cloud technology in the c
 
 In a change to the usual lab format we will be primarily concentrating on answering questions rather than copying and pasting code.
 
+### Quiz Links
+[Round One](https://anhawkin.businesscatalyst.com/summit/techlab24-quiz.html)
+
+
 ### Useful Links
 [Adobe Target Node Client](https://www.npmjs.com/package/@adobe/target-node-client)
 
