@@ -4,7 +4,9 @@ It's good to have you here and we hope this resource will prove useful today and
 
 We've designed a lab that places some Adobe Experience Cloud technology in the context of potential use cases. We heard feedback from previous labs that it's useful to go through the theoretical process of configuring and connecting to services and sending and receiving data but it's even more useful to see it practically applied.
 
-In a change to the usual lab format we will be primarily concentrating on answering questions rather than copying and pasting code.
+In a change to the usual lab format we will be primarily concentrating on answering questions rather than copying and pasting code. Again, this is based on previous feedback. Don't worry, this lab will definitely be technical and the questions will require you to review and run code. And please don't forget to provide your feedback on this lab so we can improve - it really is valuable!
+
+
 
 ### Quiz Links
 [Round One](https://anhawkin.businesscatalyst.com/summit/techlab24-quiz.html)
