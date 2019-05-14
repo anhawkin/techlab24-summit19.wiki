@@ -1,0 +1,1 @@
+By default the Node package utilises the [batch API](http://developers.adobetarget.com/api/#server-side-batch-delivery). This is very useful because we can reference multiple mbox parameters in a single request to the server and consume each response. In app.js this is exactly what we are doing. Simply referencing two different mboxes and handling the response accordingly.
