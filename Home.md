@@ -4,7 +4,7 @@ It's good to have you here and we hope this resource will prove useful today and
 
 We've designed a lab that places some Adobe Experience Cloud technology in the context of potential use cases. We heard feedback from previous labs that it's useful to go through the theoretical process of configuring and connecting to services and sending and receiving data but it's even more useful to see it practically applied.
 
-In a change to the usual lab format we will be primarily concentrating on answering questions rather than copying and pasting code. Again, this is based on previous feedback. Don't worry, this lab will definitely be technical and the questions will require you to review and run code. And please don't forget to provide your feedback on this lab so we can improve - it really is valuable!
+In a change to the usual lab format we will be having a mix of answering questions and coding. Don't worry, this lab will definitely be technical and the questions will require you to review and run code. And please don't forget to provide your feedback on this lab so we can improve - it really is valuable!
 
 ## Target Server Side Delivery
 The first thing we're going to look at is the server side delivery from Adobe Target. Now, we've covered this in previous labs but more from a conceptual level with only basic practical use cases. Let's take a look at how we can integrate this API into a Node.js application. 
