@@ -12,11 +12,12 @@ The first thing we're going to look at is the server side delivery from Adobe Ta
 If you take a look at app.js and [this](https://www.npmjs.com/package/@adobe/target-node-client) resource you'll find everything you need to answer the questions in [round one](https://anhawkin.businesscatalyst.com/summit/techlab24-quiz.html).   
 
 ## Batch API
-By default the Node package utilises the [batch API](http://developers.adobetarget.com/api/#server-side-batch-delivery). This is very useful because we can reference multiple mbox parameters in a single request to the server and consume each response. In app.js this is exactly what we are doing. Simply referencing two different mboxes and handling the response accordingly.
+By default the Node package utilises the [batch API](http://developers.adobetarget.com/api/#server-side-batch-delivery). This is very useful because we can reference multiple mbox parameters in a single request to the server and consume each response. In app.js this is exactly what we are doing. Simply referencing two different mboxes and handling the response accordingly. Now try [round two](https://anhawkin.businesscatalyst.com/summit/techlab24-quiz2.html).
 
 
 ### Quiz Links
 [Round One](https://anhawkin.businesscatalyst.com/summit/techlab24-quiz.html)
+[Round Two](https://anhawkin.businesscatalyst.com/summit/techlab24-quiz2.html)
 
 
 ### Useful Links
