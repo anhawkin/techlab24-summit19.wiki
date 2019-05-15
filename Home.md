@@ -28,7 +28,13 @@ Details you need are:
 
 `AUTH=<Your UUID>`
 `APIHOST=runtime.adobe.io`
-`NAMESPACE=<Your namespace>` 
+`NAMESPACE=<Your namespace>`
+
+And run the following command from the terminal inside a new folder you create.
+
+`wsk property set --apihost runtime.adobe.io --auth  <Your auth code from the Runtime team>  --namespace  <Your namespace from the Runtime team>`
+
+Use the unique namespace and auth combination below that aligns with your terminal number. For example, if you are using terminal 1  
 
 anhawkin-summit-1  
 a36dfacc-c24a-4e76-adfa-ccc24ade76a1:qhxfbibRj6pUUZO6vWieBWoWTyDbXbZ4h6PO1opsVtw52GB13LzoJl0fDkbYialE
