@@ -6,7 +6,7 @@ We've designed a lab that places some Adobe Experience Cloud technology in the c
 
 In a change to the usual lab format we will be having a mix of answering questions and coding. Don't worry, this lab will definitely be technical and the questions will require you to review and run code. And please don't forget to provide your feedback on this lab so we can improve - it really is valuable!
 
-## 
+## The web application
 The main website I will have just shown is located [here](https://techlab24.azurewebsites.net/)
 
 ## Target Server Side Delivery
