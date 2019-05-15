@@ -7,7 +7,7 @@ We've designed a lab that places some Adobe Experience Cloud technology in the c
 In a change to the usual lab format we will be having a mix of answering questions and coding. Don't worry, this lab will definitely be technical and the questions will require you to review and run code. And please don't forget to provide your feedback on this lab so we can improve - it really is valuable!
 
 ## The web application
-The main website I will have just shown is located [here](https://techlab24.azurewebsites.net/)
+The main website we will be working with is located [here](https://techlab24.azurewebsites.net/)
 
 ## Target Server Side Delivery
 The first thing we're going to look at is the server side delivery from Adobe Target. Now, we've covered this in previous labs but more from a conceptual level with only basic practical use cases. Let's take a look at how we can integrate this API into a Node.js application. 
