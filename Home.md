@@ -266,7 +266,11 @@ anhawkin-summit-75
 If you haven't already done so make a new folder on the local machine to place the and be in that directory. To keep things simple just run `mkdir techlabtest  
 cd techlabtest` from your Terminal window then run your `wsk property set` command using your details.
 
+Run `wsk list` and you should see a confirmation of your namespace and entities.
 
+Adobe I/O Runtime’s computing model depends on a number of elements - called entities - that encapsulate aspects of Runtime functionality.
+
+Now open [this link](https://github.com/AdobeDocs/adobeio-runtime/blob/master/guides/creating_actions.md) on a new window and we will go through actions
 
 ### Quiz Links
 [Round One](https://anhawkin.businesscatalyst.com/summit/techlab24-quiz.html)
