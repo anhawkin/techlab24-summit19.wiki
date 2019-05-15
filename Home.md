@@ -16,7 +16,19 @@ By default the Node package utilises the [batch API](http://developers.adobetarg
 
 ## Runtime CLI
 
-Let's explore the runtime CLI. Open the Terminal and check that wsk is present by simply running the `wsk`. You see a list of commands.
+Let's explore the runtime CLI. Open the Terminal and check that wsk is present by simply running `wsk`. You should see a list of commands.
+
+Adobe I/O Runtime is based on OpenWhisk, and uses its architecture to provide function-as-a-service.
+
+The first thing we need to do is configure a `.wskprops` file. The OpenWhisk CLI uses a `.wskprops` file to configure the commands to work with a specific namespace: this means that at any given point in time, the wsk CLI will talk only with one namespace.
+
+For integrations setup on the I/O console against your Experience Cloud Org ID this involves using `aio` commands. Details are available in the lab manual. For today, I have custom namespaces so you can simply use the local machines.
+
+Details you need are:
+
+`AUTH=<Your UUID>
+APIHOST=runtime.adobe.io
+NAMESPACE=<Your namespace>` 
 
 
 
