@@ -270,7 +270,7 @@ Run `wsk list` and you should see a confirmation of your namespace and entities.
 
 Adobe I/O Runtime’s computing model depends on a number of elements - called entities - that encapsulate aspects of Runtime functionality.
 
-Now open [this link](https://github.com/AdobeDocs/adobeio-runtime/blob/master/guides/creating_actions.md) on a new window and we will go through actions
+Now open [this link](https://github.com/AdobeDocs/adobeio-runtime/blob/master/guides/creating_actions.md) in a new tab and we will go through creating actions on Runtime.
 
 ### Quiz Links
 [Round One](https://anhawkin.businesscatalyst.com/summit/techlab24-quiz.html)
