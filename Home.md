@@ -263,6 +263,9 @@ anhawkin-summit-74
 anhawkin-summit-75  
 3fdf902b-0d75-4a32-9f90-2b0d750a3204:Fl1T6m7jCUg2rlENRxy8vh6LPeCf7sLLehzcEDb9WcbWdkqSLbmZq5ON5YrgP4K6
 
+If you haven't already done so make a new folder on the local machine to place the and be in that directory. To keep things simple just run `mkdir techlabtest  
+cd techlabtest` from your Terminal window then run your `wsk property set` command using your details.
+
 
 
 ### Quiz Links
