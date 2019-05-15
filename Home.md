@@ -26,11 +26,9 @@ For integrations setup on the I/O console against your Experience Cloud Org ID t
 
 Details you need are:
 
-`AUTH=<Your UUID>
-
-APIHOST=runtime.adobe.io
-
-NAMESPACE=<Your namespace>` 
+`AUTH=<Your UUID>`
+`APIHOST=runtime.adobe.io`
+`NAMESPACE=<Your namespace>` 
 
 
 
